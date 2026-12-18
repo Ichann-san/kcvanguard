@@ -1,0 +1,7 @@
+# Dataset archives
+/final.zip
+/final/data/raw.zip
+/final/data/safe.zip
+
+# Trained model checkpoint
+/final/code/best_student_model.pth
